@@ -1,7 +1,7 @@
 #Commands
 
 ###Note:
-These commands are for version 1.1.0+ For previous versions, see [here](https://github.com/skmedix/HideNames/blob/master/Commands_old.md).
+These commands are for version 1.1.0+ For previous versions, see [here](https://github.com/skmedix/HideNames/wiki/Old-Commands).
 ##Non-op
 * /name – Show the current state of your name
 * /name toggle – Toggles the state of your name
