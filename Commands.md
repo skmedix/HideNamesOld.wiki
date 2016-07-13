@@ -2,13 +2,13 @@
 
 ###Note:
 These commands are for version 1.1.0+ For previous versions, see [here](https://github.com/skmedix/HideNames/wiki/Old-Commands).
-##Non-op
+##Non-OP
 * /name – Show the current state of your name
 * /name toggle – Toggles the state of your name
 * /name hide – Hides your name
 * /name show – Shows your name
 
-##Op
+##OP
 All those shown above, plus:
 * /name all [on/off] – Sets all connected players names to be shown or hidden, respectivly.
 * /name option default [on/off] – Sets the default state for players logging in to this server. ("on" by default)
